@@ -1,0 +1,32 @@
+app = "aiployee-autonomous-worker"
+primary_region = "sin"
+
+[build]
+
+[env]
+  LLM_PROVIDER = "gemini"
+  LLM_MODEL = "gemini-2.5-flash"
+  DEMO_FALLBACK_ON_EMPTY_KEY = "true"
+  HITL_AMOUNT_THRESHOLD = "5000"
+  PORT = "8080"
+  BASE_URL = "http://127.0.0.1:8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+  [[http_service.checks]]
+    grace_period = "15s"
+    interval = "30s"
+    method = "GET"
+    timeout = "5s"
+    path = "/api/health"
+
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1

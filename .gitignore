@@ -1,0 +1,16 @@
+file
+plan
+ppt
+learn
+frontend_export
+.venv
+.playwright-browsers
+frontend/node_modules
+frontend/dist
+.env
+sandbox_data
+__pycache__
+*.py[cod]
+.pytest_cache
+*.db
+*.sqlite3

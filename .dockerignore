@@ -1,0 +1,17 @@
+.git
+.venv
+.playwright-browsers
+frontend/node_modules
+frontend/dist
+file
+plan
+ppt
+learn
+sandbox_data/runtime
+sandbox_data/files/uploads
+sandbox_data/files/downloads
+sandbox_data/files/outputs
+.env
+__pycache__
+*.py[cod]
+.pytest_cache

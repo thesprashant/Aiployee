@@ -1,0 +1,19 @@
+services:
+  aiployee:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - PORT=8000
+      - BASE_URL=http://127.0.0.1:8000
+      - DEMO_FALLBACK_ON_EMPTY_KEY=true
+    volumes:
+      - aiployee_data:/app/sandbox_data
+    restart: unless-stopped
+
+volumes:
+  aiployee_data:

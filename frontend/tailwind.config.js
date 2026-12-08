@@ -1,0 +1,67 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        canvas: '#08090D',
+        surface: '#101218',
+        'surface-subtle': '#161922',
+        border: '#FFFFFF12',
+        'border-strong': '#FFFFFF24',
+        'text-primary': '#F4F5F8',
+        'text-secondary': '#9CA3AF',
+        'text-muted': '#6B7280',
+        accent: '#5E6AD2',
+        'accent-hover': '#4F5BC4',
+        'accent-tint': '#5E6AD21F',
+        'on-accent': '#FFFFFF',
+        success: '#10B981',
+        warning: '#F59E0B',
+        danger: '#EF4444',
+      },
+      borderRadius: {
+        sm: '6px',
+        DEFAULT: '8px',
+        md: '8px',
+        lg: '12px',
+        full: '9999px',
+      },
+      spacing: {
+        xs: '4px',
+        sm: '8px',
+        md: '12px',
+        lg: '16px',
+        'card-pad': '20px',
+        'section-gap': '24px',
+        'page-pad': '28px',
+      },
+      fontFamily: {
+        sans: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        title: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        body: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        label: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+      },
+      fontSize: {
+        'page-title': ['20px', { lineHeight: '26px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        body: ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        mono: ['12px', { lineHeight: '18px', letterSpacing: '-0.12px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+  plugins: [],
+};
